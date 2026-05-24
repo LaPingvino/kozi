@@ -1,0 +1,23 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/nav/scaffolding.xml
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Node.js broker
+broker/node_modules/
+broker/npm-debug.log
+
+# Temporary gradle dist
+gradle-dist/
+gradle.zip

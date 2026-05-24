@@ -1,0 +1,14 @@
+{
+  "name": "kozi-proximity-broker",
+  "version": "1.0.0",
+  "description": "Lightweight zero-knowledge broker for Kozi proximity exchange",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0"
+  }
+}
