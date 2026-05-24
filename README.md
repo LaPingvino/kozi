@@ -48,4 +48,4 @@ Requires Android SDK at `$ANDROID_HOME` (or `local.properties` `sdk.dir=...`).
 
 ## License
 
-AGPL-3.0.
+MIT.
